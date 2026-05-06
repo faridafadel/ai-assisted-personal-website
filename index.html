@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farida Fadel | Portfolio</title>
+    <link rel="stylesheet" href="look.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="quick-dock">
+    <a href="#profile" title="About"><i class="fas fa-user"></i></a>
+    <a href="#education" title="Education"><i class="fas fa-graduation-cap"></i></a>
+    <a href="#skills" title="Skills"><i class="fas fa-star"></i></a>
+    <a href="#experience" title="Experience"><i class="fas fa-briefcase"></i></a>
+    <a href="#projects" title="Projects"><i class="fas fa-folder-open"></i></a>
+    <a href="#contact" title="Contact"><i class="fas fa-paper-plane"></i></a>
+    <button id="modeToggle" title="Toggle mode"><i class="fas fa-moon"></i></button>
+</nav>
+
+<div class="app-shell">
+    <aside id="profile" class="profile-panel reveal">
+        <p class="eyebrow">Open to internships and project collaborations</p>
+        <img src="image.jpeg" alt="Farida Fadel" class="profile">
+        <h1>Farida Fadel</h1>
+        <p class="title">Management of Information & Communication Technology Student</p>
+        <p id="typingText" class="typing-text"></p>
+        <p class="contact-details">Cairo, Egypt | +20 1211537777 | faridafadel06@gmail.com</p>
+        <div class="header-cta">
+            <a href="#contact" class="primary-btn">Let's Collaborate</a>
+            <button id="showBioBtn" class="ghost-btn">Show Quick Bio</button>
+        </div>
+        <p id="quickBio" class="quick-bio hidden">
+            AUC student focused on digital strategy, analytics, and product-oriented web experiences.
+        </p>
+    </aside>
+
+    <main class="content-panel">
+    <section id="highlights" class="reveal card-surface">
+        <h2>Highlights</h2>
+        <div class="highlights-grid">
+            <article class="highlight-card">
+                <p class="highlight-number" data-target="3">0</p>
+                <p>Internship Experiences</p>
+            </article>
+            <article class="highlight-card">
+                <p class="highlight-number" data-target="7">0</p>
+                <p>Technical Tools</p>
+            </article>
+            <article class="highlight-card">
+                <p class="highlight-number" data-target="2027">0</p>
+                <p>Expected Graduation Year</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="quote-section" class="api-container reveal card-surface">
+        <h2>Motivational Quote</h2>
+        <div id="quote-display">
+            <p id="quote-text">Loading inspiration...</p>
+            <p id="quote-author"></p>
+        </div>
+        <button id="newQuoteBtn">Refresh Quote</button>
+    </section>
+
+    <section id="education" class="reveal card-surface">
+        <h2>Education</h2>
+        <h3>American University in Cairo</h3>
+        <p>B.B.A Management of Information and Communication Technology</p>
+        <p>GPA: 3.89 / 4.0 – Highest Honors | Expected 2027</p>
+    </section>
+
+    <section id="skills" class="reveal card-surface">
+        <h2>Skills</h2>
+        <div class="chip-row" id="skillFilters">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="data">Data</button>
+            <button class="chip" data-filter="dev">Development</button>
+            <button class="chip" data-filter="business">Business</button>
+        </div>
+        <div id="skillsList" class="skills-bars">
+            <article class="skill-bar-item" data-category="data">
+                <div class="skill-top">
+                    <span>Excel</span><span>90%</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-level="90"></span></div>
+            </article>
+            <article class="skill-bar-item" data-category="data">
+                <div class="skill-top">
+                    <span>SQL & MySQL</span><span>86%</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-level="86"></span></div>
+            </article>
+            <article class="skill-bar-item" data-category="dev">
+                <div class="skill-top">
+                    <span>JavaScript</span><span>82%</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-level="82"></span></div>
+            </article>
+            <article class="skill-bar-item" data-category="dev">
+                <div class="skill-top">
+                    <span>C++</span><span>74%</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-level="74"></span></div>
+            </article>
+            <article class="skill-bar-item" data-category="data">
+                <div class="skill-top">
+                    <span>R</span><span>75%</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-level="75"></span></div>
+            </article>
+            <article class="skill-bar-item" data-category="business">
+                <div class="skill-top">
+                    <span>Power BI</span><span>80%</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-level="80"></span></div>
+            </article>
+            <article class="skill-bar-item" data-category="dev">
+                <div class="skill-top">
+                    <span>Figma</span><span>78%</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-level="78"></span></div>
+            </article>
+        </div>
+        <div class="skill-input-group">
+            <input type="text" id="newSkill" placeholder="Add a skill">
+            <button id="addSkill">Add</button>
+        </div>
+    </section>
+
+    <section id="experience" class="reveal card-surface">
+    <h2><i class="fas fa-briefcase"></i> Work Experience</h2>
+    <div class="timeline">
+        <div class="exp-item" data-role="organizer">
+            <div class="exp-header">
+                <h3>AUC Career Center – Event Organizer</h3>
+                <span class="date">Sept – Dec 2025</span>
+            </div>
+            <button class="details-toggle" type="button">Show details</button>
+            <ul>
+                <li>Coordinated campus career events with major employers.</li>
+                <li>Organized professional networking sessions for students.</li>
+            </ul>
+        </div>
+
+        <div class="exp-item" data-role="consulting">
+            <div class="exp-header">
+                <h3>LYNX Strategic Business Advisors – Consulting Intern</h3>
+                <span class="date">Aug – Sept 2025</span>
+            </div>
+            <button class="details-toggle" type="button">Show details</button>
+            <ul>
+                <li>Conducted market research and stakeholder mapping.</li>
+                <li>Drafted consulting proposals and reports.</li>
+            </ul>
+        </div>
+
+        <div class="exp-item" data-role="systems">
+            <div class="exp-header">
+                <h3>Talaat Moustafa Group – Information Systems Intern</h3>
+                <span class="date">Aug 2025</span>
+            </div>
+            <button class="details-toggle" type="button">Show details</button>
+            <ul>
+                <li>Designed MySQL databases and ERD diagrams.</li>
+                <li>Built front-end UI using HTML, CSS, and JavaScript.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+    <section id="projects" class="reveal card-surface">
+        <h2>Featured Projects</h2>
+        <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <section id="contact" class="reveal card-surface">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Name" required><br>
+            <input type="email" id="email" placeholder="Email" required><br>
+            <textarea id="message" placeholder="Message" required></textarea><br>
+            <button type="submit">Send Message</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
